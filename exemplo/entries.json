@@ -1,0 +1,61 @@
+{
+  "campaign": "Ana for Council 2026",
+  "entries": [
+    {
+      "kind": "donation",
+      "name": "Joao P.",
+      "amount": 5000,
+      "category": "individual",
+      "identified": true,
+      "date": "2026-09-02"
+    },
+    {
+      "kind": "donation",
+      "name": "Maria L.",
+      "amount": 2500,
+      "category": "individual",
+      "identified": true,
+      "date": "2026-09-10"
+    },
+    {
+      "kind": "donation",
+      "name": "Anonymous",
+      "amount": 800,
+      "category": "individual",
+      "identified": false,
+      "date": "2026-09-12"
+    },
+    {
+      "kind": "donation",
+      "name": "Local Bakery Ltd",
+      "amount": 10000,
+      "category": "company",
+      "identified": true,
+      "date": "2026-09-15"
+    },
+    {
+      "kind": "expense",
+      "name": "Print shop",
+      "amount": 4200,
+      "category": "printing",
+      "identified": true,
+      "date": "2026-09-20"
+    },
+    {
+      "kind": "expense",
+      "name": "Social ads",
+      "amount": 3100,
+      "category": "ads",
+      "identified": true,
+      "date": "2026-09-25"
+    },
+    {
+      "kind": "expense",
+      "name": "Venue rental",
+      "amount": 1800,
+      "category": "events",
+      "identified": true,
+      "date": "2026-10-01"
+    }
+  ]
+}
